@@ -1,0 +1,91 @@
+/*
+  VINZ typography
+  ---------------
+  Edit this file to wire custom fonts. Drop the files into public/fonts/,
+  then match the filenames and formats in the @font-face rules below.
+
+  Tokens:
+    --font-primary    navigation, descriptions, captions, labels, buttons, supporting text
+    --font-brand      VlNZ wordmark and Maltiner Display headings
+    --font-editorial  remaining editorial accents that still use Cormorant Garamond
+*/
+
+/* -------------------------------------------------------------------------- */
+/* Maltiner Display — brand wordmark and editorial headings                   */
+/* File already in place: public/fonts/MaltinerDisplay.woff                   */
+/* This face has no uppercase I, and its digit / & / | glyphs are empty.      */
+/* Headings use MaltinerText so I renders as l and missing glyphs stay readable. */
+/* -------------------------------------------------------------------------- */
+
+@font-face {
+  font-family: "Maltiner Display";
+  src: url("/fonts/MaltinerDisplay.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Eixample Villa — primary UI and body type                                  */
+/* Files in place:                                                            */
+/*   public/fonts/EixampleVilla-Regular.ttf  weight 400                       */
+/*   public/fonts/EixampleVilla-Bold.ttf     weight 700                       */
+/*                                                                            */
+/* Later weights can be added the same way when the files exist:              */
+/*   Light 300  — EixampleVilla-Light.woff2  (or .ttf / .otf / .woff)          */
+/*   Medium 500 — EixampleVilla-Medium.woff2 (or .ttf / .otf / .woff)          */
+/*                                                                            */
+/* Do not replace Eixample Villa with a Google Font.                          */
+/* -------------------------------------------------------------------------- */
+
+@font-face {
+  font-family: "Eixample Villa";
+  src: url("/fonts/EixampleVilla-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Eixample Villa";
+  src: url("/fonts/EixampleVilla-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Custom Editorial — drop-in slot                                            */
+/*                                                                            */
+/* 1. Add the font file to public/fonts/, for example:                        */
+/*      CustomEditorial-Regular.woff2                                         */
+/*      CustomEditorial-Italic.woff2                                          */
+/* 2. Uncomment the @font-face rules below.                                   */
+/* 3. Update the filename and format() if your files differ.                  */
+/*                                                                            */
+/* Until then, --font-editorial falls back to Cormorant Garamond, then Georgia. */
+/* -------------------------------------------------------------------------- */
+
+/*
+@font-face {
+  font-family: "Custom Editorial";
+  src: url("/fonts/CustomEditorial-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Custom Editorial";
+  src: url("/fonts/CustomEditorial-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+*/
+
+:root {
+  --font-primary: "Eixample Villa", system-ui, -apple-system, sans-serif;
+  --font-brand: "Maltiner Display", Georgia, serif;
+  --font-editorial: "Custom Editorial", "Cormorant Garamond", Georgia, serif;
+}
