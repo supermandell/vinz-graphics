@@ -1,6 +1,6 @@
 # Vinz — Social Media Graphic Designer
 
-A championship-luxury portfolio for Vinz, themed after the M8 World Championship broadcast look. Obsidian pattern, champagne-gold metal, and a restrained crimson accent carry the design. The gallery uses published Behance projects stored in `public/designs/`. Dark M8 backgrounds live in `public/m8/`. Championship frames, the flame mark, and the crimson slash are drawn in CSS and SVG so no white-edged JPEG frames are placed on the dark layout.
+A dark-luxury portfolio for Vinz — Social Media Graphic Designer. Obsidian textures, metallic champagne-gold accents, and custom typography carry the design. The gallery uses published Behance projects stored in `public/designs/`. Decorative frames, the flame mark, and the crimson slash are drawn in CSS and SVG so no white-edged JPEG frames are placed on the dark layout.
 
 The brand wordmark and editorial headings use Maltiner Display from `public/fonts/MaltinerDisplay.woff`. That face has no uppercase `I`, so visible Maltiner text maps `I` to lowercase `l`. Screen readers still hear the real wording through accessible text. Keep `text-transform: none` on Maltiner headings and the wordmark so the lowercase `l` is not forced back to `L`.
 
